@@ -1,92 +1,77 @@
 <div align="center">
 
-<img src="assets/infin8-apps-hero.webp" alt="Infin8 Apps — software, audio, AI and games" width="100%">
+<a href="https://infin8apps.com"><img src="assets/brand/infin8-apps.webp" alt="Infin8 Apps" width="600"></a>
 
-# Hey, I’m Jaco 👋
+# Hey, I’m Jaco
 
-**Developer • Product creator • Infin8 Apps**
+**Developer · Product creator · Infin8 Apps**
 
-I create software, AI-powered tools, audio applications, and browser games — from the first idea through design and development.
+I build creative software, audio tools, AI companions and browser games — bringing design, development and everyday use together.
 
-**[🌌 Infin8 Apps](https://infin8apps.com) · [🎮 Play Infin8 Arcade](https://infin8apps.com/games/) · [🎬 Accentu8It Studio](https://accentu8it.infin8apps.com)**
-
-<a href="https://infin8apps.com"><img src="assets/Infin8apps-website.webp" alt="Explore the Infin8 Apps website" width="100%"></a>
+**[Infin8 Apps](https://infin8apps.com) · [Arcade & EcoSphere](https://infin8apps.com/games/) · [Accentu8It Studio](https://accentu8it.infin8apps.com)**
 
 </div>
 
----
+## Infin8 Assistant, Fin & Finny
 
-## What I’m building
+Fin and Finny give Infin8 a familiar face across the ecosystem. The current Infin8 Assistant brings a local workspace, creative tools, voice and controlled operations together. The desktop Assistant and Control Panel remain in active development.
 
-### 🎮 Infin8 Arcade
+<a href="https://infin8apps.com/#development-control-panel"><img src="assets/assistant/infin8-assistant-fin-finny.webp" alt="Infin8 Assistant, Fin and Finny with the current real Control Panel interface" width="100%"></a>
 
-Original, free-to-play browser games — from arcade action and educational adventures to evolving 3D winter-world experiences.
+Finny helps visitors on the website. Enrolled creators set up their stream companion through their [Infin8 Account](https://infin8apps.com/account#creator).
 
-<p align="center">
-  <a href="https://infin8apps.com/games/"><img src="assets/Infin8Arcade-main.webp" alt="Infin8 Arcade" width="49%"></a>
-  <a href="https://infin8apps.com/games/"><img src="assets/Infin8Education-main.webp" alt="Infin8 Education games" width="49%"></a>
-</p>
+## Creative and desktop apps
 
-**[Play the games →](https://infin8apps.com/games/)**
-
-### 🎬 Accentu8It — Creator Studio
-
-A creative workspace for planning scenes, working with music and lyrics, and developing images and video. Creator access and some workflows remain in development.
+Four focused Windows applications: **Editor, Design, Optimizer and Sentinel**. The images below show their current public interfaces.
 
 <p align="center">
-  <a href="https://accentu8it.infin8apps.com"><img src="assets/Accentu8It-landing.webp" alt="Accentu8It creator studio landing" width="49%"></a>
-  <a href="https://accentu8it.infin8apps.com"><img src="assets/Accentu8It-studio.webp" alt="Accentu8It Studio interface" width="49%"></a>
-</p>
-
-**[Explore Accentu8It →](https://accentu8it.infin8apps.com)**
-
-### 🤖 Infin8 Assistant & Fin
-
-A local-first AI and voice workspace built around practical tools, creative workflows, and everyday operations. The desktop Assistant is an internal project in active development.
-
-<p align="center">
-  <img src="assets/Infin8Assistant-main.webp" alt="Infin8 Assistant interface" width="100%">
-</p>
-
-### 🎹 Infin8 Audio
-
-Creative audio tools covering synthesis, effects, tuning, vocal work, and realtime sound processing — designed around one connected Infin8 Audio ecosystem.
-
-<p align="center">
-  <img src="assets/Infin8Chain-main.webp" alt="Infin8 Audio Chain" width="49%">
-  <img src="assets/Infin8Synth-main.webp" alt="Infin8 Synth" width="49%">
+<a href="https://infin8apps.com/#infin8-editor"><img src="assets/apps/editor.webp" alt="Current Infin8 Editor Projects workspace" width="49%"></a>
+<a href="https://infin8apps.com/#infin8-design"><img src="assets/apps/design.webp" alt="Current Infin8 Design website project workspace" width="49%"></a>
 </p>
 <p align="center">
-  <img src="assets/Infin8Effects-main.webp" alt="Infin8 Effects" width="32%">
-  <img src="assets/Infin8Tune-main.webp" alt="Infin8 Tune" width="32%">
-  <img src="assets/Infin8Vox-main.webp" alt="Infin8 Vox" width="32%">
+<a href="https://infin8apps.com/#infin8-optimizer"><img src="assets/apps/optimizer.webp" alt="Infin8 Optimizer interface" width="49%"></a>
+<a href="https://infin8apps.com/#sentinel"><img src="assets/apps/sentinel.webp" alt="Infin8 Sentinel interface" width="49%"></a>
 </p>
 
-### 🖥️ Creative and desktop applications
+Editor covers video projects, captions and creative formats. Design works with real website folders and controlled export. Optimizer and Sentinel help review PC performance, diagnostics and local activity.
 
-Design, editing, performance optimization, and diagnostic software developed as part of the wider Infin8 Apps collection.
+## Infin8 Audio
+
+**Eight connected audio products:** Audio Chain, Synth, MicPre, Tune, Effects, Amp, Voice Mod and Vox. Chain and Voice Mod are standalone applications; the other six also offer VST3 workflows.
 
 <p align="center">
-  <img src="assets/Infin8Editor-main.webp" alt="Infin8 Editor" width="49%">
-  <img src="assets/Infin8Design-main.webp" alt="Infin8 Design" width="49%">
+<img src="assets/audio/chain.webp" alt="Infin8 Audio Chain interface" width="49%">
+<img src="assets/audio/synth.webp" alt="Infin8 Synth interface" width="49%">
 </p>
 <p align="center">
-  <img src="assets/Infin8Optimizer-main.webp" alt="Infin8 Optimizer" width="49%">
-  <img src="assets/Infin8Sentinel-main.webp" alt="Infin8 Sentinel" width="49%">
+<img src="assets/audio/mic-pre.webp" alt="Infin8 MicPre interface" width="32%">
+<img src="assets/audio/tune.webp" alt="Infin8 Tune interface" width="32%">
+<img src="assets/audio/effects.webp" alt="Infin8 Effects interface" width="32%">
+</p>
+<p align="center">
+<img src="assets/audio/amp.webp" alt="Infin8 Amp interface" width="32%">
+<img src="assets/audio/voice-mod.webp" alt="Infin8 Voice Mod interface" width="32%">
+<img src="assets/audio/vox.webp" alt="Infin8 Vox interface" width="32%">
 </p>
 
----
+The twelve Apps and Audio products have official **0.1.0 Windows releases**. See the [current catalog and access details](https://infin8apps.com) on the website. The Assistant keeps its separate development status.
+
+## Arcade & Infin8 EcoSphere
+
+Free browser games, arcade action and an evolving shared winter world. **Infin8 EcoSphere — Winter World** brings exploration and community activities into the same world.
+
+<a href="https://infin8apps.com/games/infin8-ecosphere/"><img src="assets/ecosphere/banner.webp" alt="Infin8 EcoSphere community winter world" width="100%"></a>
+
+**[Explore the Arcade](https://infin8apps.com/games/) · [Enter EcoSphere](https://infin8apps.com/games/infin8-ecosphere/)**
+
+## Accentu8It Studio
+
+A creator workspace for music, lyrics, scene planning and video production. Available tools and project workflows follow your account access.
+
+<a href="https://accentu8it.infin8apps.com"><img src="assets/accentu8it/studio.webp" alt="Accentu8It Studio creative workspace" width="100%"></a>
 
 ## About my work
 
-I enjoy combining **software engineering, visual design, AI, audio, and interactive experiences** into products people can actually use. Most of my work is hands-on and independently developed under **Infin8 Apps**.
+I enjoy combining software engineering, visual design, audio and interactive experiences into products people can use. Most of my work is independently developed under **Infin8 Apps**.
 
-Interested in a collaboration, demo, or project? Visit **[infin8apps.com](https://infin8apps.com)** to explore the current products and ways to connect.
-
-<div align="center">
-
-<a href="https://infin8apps.com"><img src="assets/infin8-apps-poster.webp" alt="Infin8 Apps" width="45%"></a>
-
-**Built with creativity, curiosity, and a lot of code.**
-
-</div>
+For current products, support or collaboration, visit **[infin8apps.com](https://infin8apps.com)**.
