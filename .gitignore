@@ -1,0 +1,7 @@
+# Secrets, logs, OS and tool residue (never source)
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+/.claude/
