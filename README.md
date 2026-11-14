@@ -37,11 +37,12 @@ Editor covers video projects, captions and creative formats. Design works with r
 
 ## Infin8 Audio
 
-**Eight connected audio products:** Audio Chain, Synth, MicPre, Tune, Effects, Amp, Voice Mod and Vox. Chain and Voice Mod are standalone applications; the other six also offer VST3 workflows.
+**Nine connected audio products:** Audio Chain, Synth, Master, MicPre, Tune, Effects, Amp, Voice Mod and Vox. Chain and Voice Mod are standalone applications; the other seven also offer VST3 workflows.
 
 <p align="center">
-<img src="assets/audio/chain.webp" alt="Infin8 Audio Chain interface" width="49%">
-<img src="assets/audio/synth.webp" alt="Infin8 Synth interface" width="49%">
+<img src="assets/audio/chain.webp" alt="Infin8 Audio Chain interface" width="32%">
+<img src="assets/audio/synth.webp" alt="Infin8 Synth interface" width="32%">
+<img src="assets/audio/master.webp" alt="Infin8 Master interface" width="32%">
 </p>
 <p align="center">
 <img src="assets/audio/mic-pre.webp" alt="Infin8 MicPre interface" width="32%">
