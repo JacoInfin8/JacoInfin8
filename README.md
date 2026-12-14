@@ -16,7 +16,7 @@ I build Windows audio tools and creative apps, the Accentu8It video studio and I
 
 I’m developing Infin8 Assistant and the Control Panel for local projects, voice and computer tasks. The desktop Assistant is still in development and has no public download.
 
-<a href="https://infin8apps.com/#development-control-panel"><img src="assets/assistant/infin8-assistant-fin-finny.webp" alt="Infin8 Assistant, Fin and Finny in the Control Panel" width="100%"></a>
+<a href="https://infin8apps.com/support#fin-support-desk"><img src="assets/assistant/infin8-assistant-fin-finny.webp" alt="Infin8 Assistant, Fin and Finny in the Control Panel" width="100%"></a>
 
 Finny answers questions on the [Infin8 Apps website](https://infin8apps.com/support). Enrolled creators can set up their stream companion in [Infin8 Account](https://infin8apps.com/account#creator).
 
